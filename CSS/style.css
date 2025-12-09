@@ -1,0 +1,26 @@
+
+     h1 {
+            color: orangered;
+            text-align: center;
+            font-size: 60px;
+       }
+
+       p {
+        color: white;
+        background-color: crimson;
+        font-size: 20px;
+       }
+
+       a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        background-color: crimson;
+        width: 100px;
+        height: 50px;
+        line-height: 50px;
+        display: block;
+       }
+
+      
+       
